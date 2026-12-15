@@ -6,6 +6,7 @@ Estagiário de investigação no HumanISE / INESC TEC.
 ### Projetos
 
 **[hallu-probe](https://github.com/EnricoPacheco/hallu-probe)**
+
 Sondas lineares sobre os estados internos de um LLM, treinadas camada a camada
 em TruthfulQA, para testar se afirmação fundamentada e afirmação inventada já
 estão linearmente separadas antes do token sair. 790 perguntas, 1580 afirmações,
@@ -15,6 +16,7 @@ código de medição está testado ponta a ponta em ativações sintéticas. Nen
 resultado sobre modelo real ainda.
 
 **[KNN-AlgorithmAnalysis](https://github.com/EnricoPacheco/KNN-AlgorithmAnalysis)**
+
 kNN e Local Outlier Factor implementados do zero, sem scikit-learn. Validação
 cruzada de 10 folds em cerca de 50 datasets com ruído, k em 1, 3, 5 e 11,
 Friedman e Wilcoxon. A variante adaptativa perdeu para o k fixo: o LOF marca
@@ -23,9 +25,11 @@ precisão que fazia falta. Em grupo com [@egrigorio](https://github.com/egrigori
 e [@mtsguerra](https://github.com/mtsguerra).
 
 **Truco com aprendizagem por reforço**
+
 MaskablePPO em self-play, backend em FastAPI, interface em SVG.
 
 **Brasilião**
+
 Jogo de trivia em que quanto mais rara a resposta, mais pontos vale.
 
 ### Contacto
