@@ -51,7 +51,7 @@ Jogo de trivia em que quanto mais rara a resposta, mais pontos vale.
 ### Linguagens
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EnricoPacheco&layout=compact&langs_count=6&hide_border=true&bg_color=0A0E1A&title_color=4CC2F1&text_color=E8EEF7" alt="Linguagens mais usadas">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EnricoPacheco&layout=compact&langs_count=6&hide=jupyter%20notebook,html&hide_border=true&bg_color=0A0E1A&title_color=4CC2F1&text_color=E8EEF7" alt="Linguagens mais usadas">
 </p>
 
 ### Contacto
