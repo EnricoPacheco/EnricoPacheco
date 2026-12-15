@@ -1,69 +1,33 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="Enrico Pacheco Sanchez" src="assets/banner-dark.svg">
-</picture>
+## Enrico Pacheco Sanchez
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-0A0E1A?style=for-the-badge&logo=python&logoColor=4CC2F1" alt="Python">
-  <img src="https://img.shields.io/badge/PyTorch-0A0E1A?style=for-the-badge&logo=pytorch&logoColor=F0A42B" alt="PyTorch">
-  <img src="https://img.shields.io/badge/scikit--learn-0A0E1A?style=for-the-badge&logo=scikitlearn&logoColor=4CC2F1" alt="scikit-learn">
-  <img src="https://img.shields.io/badge/FastAPI-0A0E1A?style=for-the-badge&logo=fastapi&logoColor=4CC2F1" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Java-0A0E1A?style=for-the-badge&logo=openjdk&logoColor=F0A42B" alt="Java">
-  <img src="https://img.shields.io/badge/LaTeX-0A0E1A?style=for-the-badge&logo=latex&logoColor=F0A42B" alt="LaTeX">
-</p>
+Estudante de Ciência de Computadores na FCUP, Porto. Termino em junho de 2027.
+Estagiário de investigação no HumanISE / INESC TEC.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cards-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/cards-light.svg">
-  <img alt="Now, and how I work" src="assets/cards-dark.svg">
-</picture>
+### Projetos
 
-> **A probe that fits proves nothing. A probe that transfers does.**
-
-Final-year Computer Science student at FCUP (Porto), graduating June 2027.
-Research intern at HumanISE / INESC TEC.
-
-Most of what I build is about measurement: whether a model's internal state
-actually carries the thing we claim it carries, and whether the evaluation we
-ran is the one that answers the question.
-
-## Current
-
-**[hallu-probe](https://github.com/EnricoPacheco/hallu-probe)** &nbsp;·&nbsp; can you
-tell that a language model is about to confabulate by reading its hidden states
-instead of its output? Linear probes trained per layer on TruthfulQA. The score
-that decides whether this is interesting is cross-category transfer, not
-in-domain fit, so the split is by topic and by question rather than by row. The
-measurement code is tested end to end on synthetic activations; no result on a
-real model is claimed yet.
-
-**Brain-region / CNN visualiser** &nbsp;·&nbsp; desktop app that puts cortical
-regions next to the layers of a pretrained vision network and shows the
-correspondence between them, derived from data instead of asserted by analogy.
-Simulated data first, fMRI after.
-
-**Brasilião** &nbsp;·&nbsp; Brazilian trivia game where the rarer your answer, the
-more it scores, built as an 8-bit football arcade.
-
-## Earlier
+**[hallu-probe](https://github.com/EnricoPacheco/hallu-probe)**
+Sondas lineares sobre os estados internos de um LLM, treinadas camada a camada
+em TruthfulQA, para testar se afirmação fundamentada e afirmação inventada já
+estão linearmente separadas antes do token sair. 790 perguntas, 1580 afirmações,
+37 categorias. A divisão é por pergunta e por categoria porque a divisão por
+linha vaza o prompt: 82,9% das linhas de teste tinham o seu prompt no treino. O
+código de medição está testado ponta a ponta em ativações sintéticas. Nenhum
+resultado sobre modelo real ainda.
 
 **[KNN-AlgorithmAnalysis](https://github.com/EnricoPacheco/KNN-AlgorithmAnalysis)**
-&nbsp;·&nbsp; kNN and Local Outlier Factor implemented from scratch, benchmarked
-across ~50 noisy datasets with Friedman and Wilcoxon tests. The adaptive variant
-did not beat the fixed-k baseline; the reason it did not (a density estimator
-cannot separate genuine noise from the natural sparsity of a decision boundary)
-was the part worth writing down. Group project with
-[@egrigorio](https://github.com/egrigorio) and
-[@mtsguerra](https://github.com/mtsguerra).
+kNN e Local Outlier Factor implementados do zero, sem scikit-learn. Validação
+cruzada de 10 folds em cerca de 50 datasets com ruído, k em 1, 3, 5 e 11,
+Friedman e Wilcoxon. A variante adaptativa perdeu para o k fixo: o LOF marca
+fronteira de decisão esparsa como ruído e alarga o k justamente onde era
+precisão que fazia falta. Em grupo com [@egrigorio](https://github.com/egrigorio)
+e [@mtsguerra](https://github.com/mtsguerra).
 
-**Truco with deep reinforcement learning** &nbsp;·&nbsp; MaskablePPO self-play,
-FastAPI backend, SVG web interface.
+**Truco com aprendizagem por reforço**
+MaskablePPO em self-play, backend em FastAPI, interface em SVG.
 
-## Contact
+**Brasilião**
+Jogo de trivia em que quanto mais rara a resposta, mais pontos vale.
 
-<p>
-  <a href="https://www.linkedin.com/in/enrico-pacheco/"><img src="https://img.shields.io/badge/LinkedIn-0A0E1A?style=for-the-badge&logo=linkedin&logoColor=4CC2F1" alt="LinkedIn"></a>
-  <a href="mailto:enriquinho179@gmail.com"><img src="https://img.shields.io/badge/Email-0A0E1A?style=for-the-badge&logo=gmail&logoColor=F0A42B" alt="Email"></a>
-</p>
+### Contacto
 
+[LinkedIn](https://www.linkedin.com/in/enrico-pacheco/) · enriquinho179@gmail.com
