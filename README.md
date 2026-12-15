@@ -1,4 +1,20 @@
-## Enrico Pacheco Sanchez
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=110&color=0:0A0E1A,100:1B3A57&text=Enrico%20Pacheco%20Sanchez&fontColor=E8EEF7&fontSize=38&fontAlign=50&fontAlignY=52" alt="Enrico Pacheco Sanchez">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-0A0E1A?style=for-the-badge&logo=python&logoColor=4CC2F1" alt="Python">
+  <img src="https://img.shields.io/badge/PyTorch-0A0E1A?style=for-the-badge&logo=pytorch&logoColor=F0A42B" alt="PyTorch">
+  <img src="https://img.shields.io/badge/scikit--learn-0A0E1A?style=for-the-badge&logo=scikitlearn&logoColor=4CC2F1" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/NumPy-0A0E1A?style=for-the-badge&logo=numpy&logoColor=4CC2F1" alt="NumPy">
+  <img src="https://img.shields.io/badge/pandas-0A0E1A?style=for-the-badge&logo=pandas&logoColor=F0A42B" alt="pandas">
+  <br>
+  <img src="https://img.shields.io/badge/FastAPI-0A0E1A?style=for-the-badge&logo=fastapi&logoColor=4CC2F1" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Jupyter-0A0E1A?style=for-the-badge&logo=jupyter&logoColor=F0A42B" alt="Jupyter">
+  <img src="https://img.shields.io/badge/Java-0A0E1A?style=for-the-badge&logo=openjdk&logoColor=F0A42B" alt="Java">
+  <img src="https://img.shields.io/badge/LaTeX-0A0E1A?style=for-the-badge&logo=latex&logoColor=4CC2F1" alt="LaTeX">
+  <img src="https://img.shields.io/badge/Git-0A0E1A?style=for-the-badge&logo=git&logoColor=F0A42B" alt="Git">
+</p>
 
 Estudante de Ciência de Computadores na FCUP, Porto. Termino em junho de 2027.
 Estagiário de investigação no HumanISE / INESC TEC.
@@ -31,6 +47,12 @@ MaskablePPO em self-play, backend em FastAPI, interface em SVG.
 **Brasilião**
 
 Jogo de trivia em que quanto mais rara a resposta, mais pontos vale.
+
+### Linguagens
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EnricoPacheco&layout=compact&langs_count=6&hide_border=true&bg_color=0A0E1A&title_color=4CC2F1&text_color=E8EEF7" alt="Linguagens mais usadas">
+</p>
 
 ### Contacto
 
