@@ -60,15 +60,10 @@ was the part worth writing down. Group project with
 **Truco with deep reinforcement learning** &nbsp;·&nbsp; MaskablePPO self-play,
 FastAPI backend, SVG web interface.
 
-<!-- CONTACTO: preencher o URL do LinkedIn e o email, depois apagar estas duas
-     linhas de comentario para a seccao passar a aparecer.
-
 ## Contact
 
 <p>
-  <a href="LINK_LINKEDIN_AQUI"><img src="https://img.shields.io/badge/LinkedIn-0A0E1A?style=for-the-badge&logo=linkedin&logoColor=4CC2F1" alt="LinkedIn"></a>
-  <a href="mailto:EMAIL_AQUI"><img src="https://img.shields.io/badge/Email-0A0E1A?style=for-the-badge&logo=maildotru&logoColor=F0A42B" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/enrico-pacheco/"><img src="https://img.shields.io/badge/LinkedIn-0A0E1A?style=for-the-badge&logo=linkedin&logoColor=4CC2F1" alt="LinkedIn"></a>
+  <a href="mailto:enriquinho179@gmail.com"><img src="https://img.shields.io/badge/Email-0A0E1A?style=for-the-badge&logo=gmail&logoColor=F0A42B" alt="Email"></a>
 </p>
-
--->
 
